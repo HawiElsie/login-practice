@@ -7,7 +7,7 @@ DB_CONFIG = {
     'user': 'root',
     'host': 'localhost',
     'database': 'login',
-    'password': 'EL42622481sie'
+    'password': 'Your password'
 }
 
 #Global variable for current user
@@ -197,7 +197,6 @@ def search_and_update_user():
     #Update button
     update_button = tk.Button(search_window, text="Update User", state="disabled", command=update_selected_user)
     update_button.pack(pady=10)
-
 
 #Delete Function
 def delete_account(dashboard):

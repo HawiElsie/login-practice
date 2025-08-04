@@ -7,7 +7,7 @@ DB_CONFIG = {
     'user': 'root',
     'host': 'localhost',
     'database': 'login',
-    'password': 'EL42622481sie'
+    'password': 'Your password'
 }
 
 #Global variable to track current user

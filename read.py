@@ -15,7 +15,7 @@ def login():
             user='root',
             host='localhost',
             database='login',
-            password='EL42622481sie'
+            password='Your password'
         )
         cursor = con.cursor()
         cursor.execute("SELECT fullname FROM users WHERE username=%s AND password=%s", (username, password))

@@ -29,4 +29,4 @@ except socket.error as e:
 except Exception as e:
     print(f"An unexpected error occurred: {e}")
 
-sys.exit() # Ensure the script exits
+sys.exit()
